@@ -18,7 +18,7 @@ Some recommended changed in case of hard to lyse bacteria:
 
 ## Other kits/protocols that worked:
 
-* https://nanoporetech.com/document/extraction-method/bact-gdna-no-miss Works very well with hard to lyse bacteria. It seems however that with this kit the amount DNA is greatly inflated/inacturate on the nanodrop. Heating and lysing time can be safely increased if necessary. 
+* https://www.promega.es/en/products/nucleic-acid-extraction/genomic-dna/wizard-genomic-dna-purification-kit/?catNum=A1120 Works very well with hard to lyse bacteria. It seems however that with this kit the amount DNA is greatly inflated/inacturate on the nanodrop. Heating and lysing time can be safely increased if necessary. 
 
 ## Other extraction tips
 
