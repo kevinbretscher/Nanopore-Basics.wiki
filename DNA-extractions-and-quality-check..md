@@ -1,8 +1,8 @@
-### Introduction
+# Introduction
 
 Nanopore flowcells can be sensitive to contamination. Additionally as theoretically there is not limit to the length of the read, ideally we extract High molecular weight DNA that is not fragmented. Therefore try to stay away from kits that use mechanical lysis such as bead-beating unless no other choice.
 
-### DNA EXTRACTION
+# DNA EXTRACTION
 
 ## Recommended kits and protocols
 
