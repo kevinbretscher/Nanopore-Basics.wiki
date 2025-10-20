@@ -42,7 +42,7 @@ See also: https://nanoporetech.com/document/input-dna-rna-qc
 
 ## Concentration
 
-For the rapid barcoding kit 20ng/ul gDNA per sample is neccesary. Measure on a Qubit, Quantifluor or alike as nanodrop seems to be inaccurate for HMW. 
+For the rapid barcoding kit 20ng/ul gDNA per sample is neccesary. Measure on a Qubit, Quantifluor, Quantus or alike as nanodrop seems to be inaccurate for HMW. 
 
 It is very important that enough DNA is added to the flow cell, if not the output with be lower quality and less.
 
